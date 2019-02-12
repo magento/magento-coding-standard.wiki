@@ -19,7 +19,7 @@ Each of these Coding Standards contain a lot of sniffs in common. However, there
 As a result it leads to inconsistency and code duplication. Extension developers are confused about what code standard to use in their extension development and Magento related projects contribution.
 
 ### Goals
-<img src="https://i.ibb.co/GtRxwhJ/Screen-Shot-2019-02-12-at-3-41-30-PM.png" width="700">
+<img src="https://i.ibb.co/8MXmVx0/Screen-Shot-2019-02-12-at-3-57-26-PM.png" width="600">
 
 1. Make it easier to run static checks for extensions developers.
 2. Store all related to Magento sniffs in one place.
