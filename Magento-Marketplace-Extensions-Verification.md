@@ -34,6 +34,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento.PHP.FinalImplementation** Magento is a highly extensible and customizable platform. The use of `final` classes and methods is prohibited. | ✖️ |
 |**Magento.PHP.Goto** Detects use of `goto`. | ✖️ |
 |**Magento.PHP.ReturnValueCheck** Detects misusing of `===` and `!===`operators when checking `srtpos`, `stripos`, `array_search` | ✖️ |
+|**Magento.Security.IncludeFile** Detects possible improper usage of include functions. | ✖️ |
 |**Magento.Security.LanguageConstruct** Detects possible usage of discouraged language constructs (`exit`, `echo`, backquotes). | ✖️ |
 |**Magento.Security.Superglobal** Detects possible usage of super global variables. | ✖️ |
 |**Magento.Strings.ExecutableRegEx** Detects executable regular expressions. | ✖️ |
@@ -41,11 +42,14 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**PSR2.Files.ClosingTag** Checks that the file does not end with a closing tag. | ✔ |
 |**Squiz.PHP.Eval** The use of `eval` is discouraged. | ✖️ |
 
-### Severity 9 warnings - Possible security issues
+### Severity 9 warnings - Possible security and issues that may cause bugs
 | Sniff Description | Fixable |
 | --- | --- |
-|**Magento.Security.IncludeFile** Detects possible improper usage of include functions. | ✖️ |
+|**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
+|**Magento.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
+|**Magento.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
 |**Magento.Security.XssTemplate** Detects not escaped output in phtml templates. | ✖️ |
+|**Squiz.PHP.NonExecutableCode** Warns about code that can never been executed. | ✖️ |
 
 ### Severity 8 warnings - Magento specific code issues
 | Sniff Description | Fixable |
@@ -55,7 +59,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
 |**Magento.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
 |**Magento.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
-|**Magento.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
 |**Magento.PHP.ShortEchoSyntax** Validate short echo syntax is used. | ✖️ |
 |**Magento.Templates.ThisInTemplate** Detects possible usage of `$this` variable files. | ✖️ |
 |**Magento.Translation.ConstantUsage** Make sure that constants are not used as the first argument of translation function. | ✖️ |
@@ -68,14 +71,12 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.CodeAnalysis.ForLoopWithTestFunctionCall** Detects for-loops that use a function call in the test expression. | ✖️ |
 |**Generic.CodeAnalysis.JumbledIncrementer** Detects incrementer jumbling in for loops. | ✖️ |
 |**Generic.CodeAnalysis.UnconditionalIfStatement** Detects unconditional if- and elseif-statements. | ✖️ |
-|**Generic.CodeAnalysis.UnusedFunctionParameter** Checks the for unused function parameters. | ✖️ |
 |**Generic.CodeAnalysis.UselessOverridingMethod** Detects unnecessary overridden methods that simply call their parent. | ✖️ |
 |**Generic.Metrics.CyclomaticComplexity** Checks the cyclomatic complexity (McCabe) for functions. | ✖️ |
 |**Generic.Metrics.NestingLevel** Checks the nesting level for methods. | ✖️ |
 |**Generic.PHP.DisallowShortOpenTag** Makes sure that shorthand PHP open tags are not used. | ✔️ ✖️ |
 |**Magento.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
 |**Magento.Exceptions.Namespace** Detects possible usage of exceptions without namespace declaration. | ✖️ |
-|**Magento.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
 |**Magento.PHP.LiteralNamespaces** Detects the use of literal class and interface names. | ✖️ |
 |**Magento.PHP.Var** Detects possible usage of `var` language construction. | ✖️ |
 |**Magento.Performance.EmptyCheck** Allows easily detect wrong approach for checking empty variables in conditions. | ✖️ |
@@ -84,13 +85,11 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Squiz.Functions.GlobalFunction** Tests for functions outside of classes. | ✖️ |
 |**Squiz.Operators.IncrementDecrementUsage** Ensures that the ++ operators are used when possible. | ✖️ |
 |**Squiz.PHP.GlobalKeyword** Stops the usage of the `global` keyword. | ✖️ |
-|**Squiz.PHP.NonExecutableCode** Warns about code that can never been executed. | ✖️ |
 |**Squiz.Scope.MemberVarScope** Verifies that class members have scope modifiers. | ✖️ |
 ### Severity 6 warnings - Code style issues
 | Sniff Description | Fixable |
 | --- | --- |
 |**Generic.ControlStructures.InlineControlStructure** Verifies that inline control statements are not present. | ✔ |
-|**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
 |**Generic.Files.LineEndings** Checks that end of line characters are correct. | ✔ |
 |**Generic.Formatting.DisallowMultipleStatements** Ensures each statement is on a line by itself. | ✔ |
 |**Generic.Functions.FunctionCallArgumentSpacing** Checks that calls to methods and functions are spaced correctly. | ✔ |
