@@ -8,7 +8,7 @@ Severity is the way to determine how strict the rule is. The higher is the sever
 | Type | Severity | Description |
 | --- | --- | --- |
 | error | 10 |  Critical code issue. |
-| warning | 9 |  Security issue (possible). |
+| warning | 9 |  Possible security and issues that may cause bugs. |
 | warning | 8 |  Magento specific code issue. |
 | warning | 7 |  General code issue. |
 | warning | 6 |  Code style issue (PSR2). |
