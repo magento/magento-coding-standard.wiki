@@ -57,6 +57,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento.Classes.ObjectInstantiation** Detects direct object instantiation via `new` keyword. | ✖️ |
 |**Magento.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
 |**Magento.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
+|**Magento.Functions.StaticFunction** Detects static function definitions. | ✖️ |
 |**Magento.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
 |**Magento.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
 |**Magento.PHP.ShortEchoSyntax** Validate short echo syntax is used. | ✖️ |
@@ -123,6 +124,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Squiz.Functions.FunctionDeclarationArgumentSpacing** Checks that arguments in function declarations are spaced correctly. | ✔ |
 |**Squiz.Functions.LowercaseFunctionKeywords** Ensures all function keywords are lowercase. | ✖️ |
 |**Squiz.Functions.MultiLineFunctionDeclaration** Ensure single and multi-line function declarations are defined correctly. | ✔ |
+|**Squiz.Operators.ValidLogicalOperators** Ensures logical operators 'and' and 'or' are not used. | ✖️ | 
 |**Squiz.Scope.MethodScope** Verifies that class methods have scope modifiers. | ✖️ |
 |**Squiz.WhiteSpace.LogicalOperatorSpacing** Verifies that operators have valid spacing surrounding them. | ✔ |
 |**Squiz.WhiteSpace.ScopeClosingBrace** Checks that the closing braces of scopes are aligned correctly. | ✔ |
