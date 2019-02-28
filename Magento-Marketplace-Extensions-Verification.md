@@ -85,6 +85,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**PEAR.Functions.ValidDefaultValue** Ensures function params with default values are at the end of the declaration. | ✖️ |
 |**Squiz.Functions.GlobalFunction** Tests for functions outside of classes. | ✖️ |
 |**Squiz.Operators.IncrementDecrementUsage** Ensures that the ++ operators are used when possible. | ✖️ |
+|**Squiz.Operators.ValidLogicalOperators** Ensures logical operators `and` and `or` are not used. | ✖️ | 
 |**Squiz.PHP.GlobalKeyword** Stops the usage of the `global` keyword. | ✖️ |
 |**Squiz.Scope.MemberVarScope** Verifies that class members have scope modifiers. | ✖️ |
 ### Severity 6 warnings - Code style issues
@@ -124,7 +125,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Squiz.Functions.FunctionDeclarationArgumentSpacing** Checks that arguments in function declarations are spaced correctly. | ✔ |
 |**Squiz.Functions.LowercaseFunctionKeywords** Ensures all function keywords are lowercase. | ✖️ |
 |**Squiz.Functions.MultiLineFunctionDeclaration** Ensure single and multi-line function declarations are defined correctly. | ✔ |
-|**Squiz.Operators.ValidLogicalOperators** Ensures logical operators 'and' and 'or' are not used. | ✖️ | 
 |**Squiz.Scope.MethodScope** Verifies that class methods have scope modifiers. | ✖️ |
 |**Squiz.WhiteSpace.LogicalOperatorSpacing** Verifies that operators have valid spacing surrounding them. | ✔ |
 |**Squiz.WhiteSpace.ScopeClosingBrace** Checks that the closing braces of scopes are aligned correctly. | ✔ |
