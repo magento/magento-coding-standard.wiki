@@ -100,7 +100,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.PHP.LowerCaseKeyword** Checks that all PHP keywords are lowercase. | ✔ |
 |**Generic.WhiteSpace.DisallowTabIndent** Throws errors if tabs are used for indentation. | ✔ |
 |**Generic.WhiteSpace.ScopeIndent** Checks that control structures are defined and indented correctly. | ✔ |
-|**Magento.Whitespace.EmptyLineMissed** Class EmptyLineMissedSniff | ✖️ |
 |**Magento.Whitespace.MultipleEmptyLines** Detects possible usage of multiple blank lines in a row. | ✖️ |
 |**PEAR.ControlStructures.ControlSignature** Verifies that control statements conform to their coding standards. | ✖️ |
 |**PSR1.Files.SideEffects** Ensures a file declares new symbols and causes no other side effects, or executes logic with side effects, but not both. | ✖️ |
