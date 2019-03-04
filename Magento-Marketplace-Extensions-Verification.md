@@ -57,6 +57,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento.Classes.ObjectInstantiation** Detects direct object instantiation via `new` keyword. | ✖️ |
 |**Magento.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
 |**Magento.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
+|**Magento.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
 |**Magento.Functions.StaticFunction** Detects static function definitions. | ✖️ |
 |**Magento.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
 |**Magento.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
