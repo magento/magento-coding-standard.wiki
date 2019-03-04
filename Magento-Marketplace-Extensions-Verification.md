@@ -54,6 +54,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 ### Severity 8 warnings - Magento specific code issues
 | Sniff Description | Fixable |
 | --- | --- |
+|**Magento.Classes.AbstractApi** Abstract classes MUST NOT be marked as public `@api`. | ✖️ |
 |**Magento.Classes.ObjectInstantiation** Detects direct object instantiation via `new` keyword. | ✖️ |
 |**Magento.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
 |**Magento.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
