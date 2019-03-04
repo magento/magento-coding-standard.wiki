@@ -48,8 +48,9 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
 |**Magento.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
 |**Magento.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
-|**Magento.Security.XssTemplate** Detects not escaped output in phtml templates. | ✖️ |
-|**Squiz.PHP.NonExecutableCode** Warns about code that can never been executed. | ✖️ |
+|**Magento.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
+|**Magento.SQL.RawQuery** Detects not escaped output in phtml templates. | ✖️ |
+|**Squiz.PHP.NonExecutableCode** Detects possible raw SQL queries. | ✖️ |
 
 ### Severity 8 warnings - Magento specific code issues
 | Sniff Description | Fixable |
