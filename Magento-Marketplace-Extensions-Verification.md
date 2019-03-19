@@ -49,8 +49,8 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
 |**Magento2.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
 |**Magento2.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
-|**Magento2.SQL.RawQuery** Detects not escaped output in phtml templates. | ✖️ |
-|**Squiz.PHP.NonExecutableCode** Detects possible raw SQL queries. | ✖️ |
+|**Magento2.SQL.RawQuery** Detects possible raw SQL queries. | ✖️ |
+|**Squiz.PHP.NonExecutableCode** Warns about code that can never been executed. | ✖️ |
 
 ### Severity 8 warnings - Magento specific code issues
 | Sniff Description | Fixable |
