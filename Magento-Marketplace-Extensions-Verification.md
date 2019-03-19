@@ -29,15 +29,15 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.PHP.DeprecatedFunctions** Discourages the use of deprecated PHP functions. | ✖️ |
 |**Generic.PHP.NoSilencedErrors** Throws an error or warning when any code prefixed with an asperand is encountered. | ✖️ |
 |**Generic.PHP.Syntax** Ensures PHP believes the syntax is clean. | ✖️ |
-|**Magento.Legacy.MageEntity** Detects typical Magento 1.x (`Mage::`) classes constructions. | ✖️ |
-|**Magento.NamingConvention.ReservedWords** Validates that class name is not reserved word. | ✖️ |
-|**Magento.PHP.FinalImplementation** Magento is a highly extensible and customizable platform. The use of `final` classes and methods is prohibited. | ✖️ |
-|**Magento.PHP.Goto** Detects use of `goto`. | ✖️ |
-|**Magento.PHP.ReturnValueCheck** Detects misusing of `===` and `!===`operators when checking `srtpos`, `stripos`, `array_search` | ✖️ |
-|**Magento.Security.IncludeFile** Detects possible improper usage of include functions. | ✖️ |
-|**Magento.Security.LanguageConstruct** Detects possible usage of discouraged language constructs (`exit`, `echo`, backquotes). | ✖️ |
-|**Magento.Security.Superglobal** Detects possible usage of super global variables. | ✖️ |
-|**Magento.Strings.ExecutableRegEx** Detects executable regular expressions. | ✖️ |
+|**Magento2.Legacy.MageEntity** Detects typical Magento 1.x (`Mage::`) classes constructions. | ✖️ |
+|**Magento2.NamingConvention.ReservedWords** Validates that class name is not reserved word. | ✖️ |
+|**Magento2.PHP.FinalImplementation** Magento is a highly extensible and customizable platform. The use of `final` classes and methods is prohibited. | ✖️ |
+|**Magento2.PHP.Goto** Detects use of `goto`. | ✖️ |
+|**Magento2.PHP.ReturnValueCheck** Detects misusing of `===` and `!===`operators when checking `srtpos`, `stripos`, `array_search` | ✖️ |
+|**Magento2.Security.IncludeFile** Detects possible improper usage of include functions. | ✖️ |
+|**Magento2.Security.LanguageConstruct** Detects possible usage of discouraged language constructs (`exit`, `echo`, backquotes). | ✖️ |
+|**Magento2.Security.Superglobal** Detects possible usage of super global variables. | ✖️ |
+|**Magento2.Strings.ExecutableRegEx** Detects executable regular expressions. | ✖️ |
 |**PSR1.Classes.ClassDeclaration** Checks the declaration of the class is correct. | ✖️ |
 |**PSR2.Files.ClosingTag** Checks that the file does not end with a closing tag. | ✔ |
 |**Squiz.PHP.Eval** The use of `eval` is discouraged. | ✖️ |
@@ -46,26 +46,26 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | Sniff Description | Fixable |
 | --- | --- |
 |**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
-|**Magento.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
-|**Magento.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
-|**Magento.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
-|**Magento.SQL.RawQuery** Detects not escaped output in phtml templates. | ✖️ |
+|**Magento2.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
+|**Magento2.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
+|**Magento2.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
+|**Magento2.SQL.RawQuery** Detects not escaped output in phtml templates. | ✖️ |
 |**Squiz.PHP.NonExecutableCode** Detects possible raw SQL queries. | ✖️ |
 
 ### Severity 8 warnings - Magento specific code issues
 | Sniff Description | Fixable |
 | --- | --- |
-|**Magento.Classes.AbstractApi** Abstract classes MUST NOT be marked as public `@api`. | ✖️ |
-|**Magento.Classes.ObjectInstantiation** Detects direct object instantiation via `new` keyword. | ✖️ |
-|**Magento.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
-|**Magento.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
-|**Magento.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
-|**Magento.Functions.StaticFunction** Detects static function definitions. | ✖️ |
-|**Magento.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
-|**Magento.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
-|**Magento.PHP.ShortEchoSyntax** Validate short echo syntax is used. | ✖️ |
-|**Magento.Templates.ThisInTemplate** Detects possible usage of `$this` variable files. | ✖️ |
-|**Magento.Translation.ConstantUsage** Make sure that constants are not used as the first argument of translation function. | ✖️ |
+|**Magento2.Classes.AbstractApi** Abstract classes MUST NOT be marked as public `@api`. | ✖️ |
+|**Magento2.Classes.ObjectInstantiation** Detects direct object instantiation via `new` keyword. | ✖️ |
+|**Magento2.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
+|**Magento2.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
+|**Magento2.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
+|**Magento2.Functions.StaticFunction** Detects static function definitions. | ✖️ |
+|**Magento2.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
+|**Magento2.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
+|**Magento2.PHP.ShortEchoSyntax** Validate short echo syntax is used. | ✖️ |
+|**Magento2.Templates.ThisInTemplate** Detects possible usage of `$this` variable files. | ✖️ |
+|**Magento2.Translation.ConstantUsage** Make sure that constants are not used as the first argument of translation function. | ✖️ |
 ### Severity 7 warnings - General code issues
 | Sniff Description | Fixable |
 | --- | --- |
@@ -79,12 +79,12 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.Metrics.CyclomaticComplexity** Checks the cyclomatic complexity (McCabe) for functions. | ✖️ |
 |**Generic.Metrics.NestingLevel** Checks the nesting level for methods. | ✖️ |
 |**Generic.PHP.DisallowShortOpenTag** Makes sure that shorthand PHP open tags are not used. | ✔️ ✖️ |
-|**Magento.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
-|**Magento.Exceptions.Namespace** Detects possible usage of exceptions without namespace declaration. | ✖️ |
-|**Magento.PHP.LiteralNamespaces** Detects the use of literal class and interface names. | ✖️ |
-|**Magento.PHP.Var** Detects possible usage of `var` language construction. | ✖️ |
-|**Magento.Performance.EmptyCheck** Allows easily detect wrong approach for checking empty variables in conditions. | ✖️ |
-|**Magento.Strings.StringConcat** Detects string concatenation via `+` operator. | ✖️ |
+|**Magento2.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
+|**Magento2.Exceptions.Namespace** Detects possible usage of exceptions without namespace declaration. | ✖️ |
+|**Magento2.PHP.LiteralNamespaces** Detects the use of literal class and interface names. | ✖️ |
+|**Magento2.PHP.Var** Detects possible usage of `var` language construction. | ✖️ |
+|**Magento2.Performance.EmptyCheck** Allows easily detect wrong approach for checking empty variables in conditions. | ✖️ |
+|**Magento2.Strings.StringConcat** Detects string concatenation via `+` operator. | ✖️ |
 |**PEAR.Functions.ValidDefaultValue** Ensures function params with default values are at the end of the declaration. | ✖️ |
 |**Squiz.Functions.GlobalFunction** Tests for functions outside of classes. | ✖️ |
 |**Squiz.Operators.IncrementDecrementUsage** Ensures that the ++ operators are used when possible. | ✖️ |
@@ -103,7 +103,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.PHP.LowerCaseKeyword** Checks that all PHP keywords are lowercase. | ✔ |
 |**Generic.WhiteSpace.DisallowTabIndent** Throws errors if tabs are used for indentation. | ✔ |
 |**Generic.WhiteSpace.ScopeIndent** Checks that control structures are defined and indented correctly. | ✔ |
-|**Magento.Whitespace.MultipleEmptyLines** Detects possible usage of multiple blank lines in a row. | ✖️ |
+|**Magento2.Whitespace.MultipleEmptyLines** Detects possible usage of multiple blank lines in a row. | ✖️ |
 |**PEAR.ControlStructures.ControlSignature** Verifies that control statements conform to their coding standards. | ✖️ |
 |**PSR1.Files.SideEffects** Ensures a file declares new symbols and causes no other side effects, or executes logic with side effects, but not both. | ✖️ |
 |**PSR1.Methods.CamelCapsMethodName** Ensures method names are defined using camel case. | ✖️ |
@@ -135,8 +135,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 ### Severity 5 warnings - Annotations and commenting
 | Sniff Description | Fixable |
 | --- | --- |
-|**Magento.Annotation.ClassAnnotationStructure** Sniff to validate structure of class, interface annotations. | ✖️ |
-|**Magento.Annotation.MethodAnnotationStructure** Sniff to validate structure of public, private, protected method annotations. | ✖️ |
-|**Magento.Annotation.MethodArguments** Sniff to validate method arguments annotations. | ✖️ |
 |**Squiz.Commenting.DocCommentAlignment** Tests that the stars in a doc comment align correctly. | ✔ |
+|**Squiz.Squiz.Commenting.ClassComment** Parses and verifies the class doc comment. | ✔ |
+|**Squiz.Commenting.FunctionCommentThrowTag** Verifies that a `@throws` tag exists for each exception type a function throws. | ✔ |
 |**Squiz.PHP.CommentedOutCode** Warn about commented out code. | ✖️ |
