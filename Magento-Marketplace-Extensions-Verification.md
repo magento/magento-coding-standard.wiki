@@ -136,6 +136,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | Sniff Description | Fixable |
 | --- | --- |
 |**Squiz.Commenting.DocCommentAlignment** Tests that the stars in a doc comment align correctly. | ✔ |
-|**Squiz.Squiz.Commenting.ClassComment** Parses and verifies the class doc comment. | ✔ |
-|**Squiz.Commenting.FunctionCommentThrowTag** Verifies that a `@throws` tag exists for each exception type a function throws. | ✔ |
+|**Squiz.Squiz.Commenting.ClassComment** Parses and verifies the class doc comment. | ✖️ |
+|**Squiz.Commenting.FunctionCommentThrowTag** Verifies that a `@throws` tag exists for each exception type a function throws. | ✖️ |
 |**Squiz.PHP.CommentedOutCode** Warn about commented out code. | ✖️ |
