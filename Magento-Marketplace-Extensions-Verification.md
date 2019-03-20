@@ -47,7 +47,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | --- | --- |
 |**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
 |**Magento2.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
-|**Magento2.PHP.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
+|**Magento2.Security.InsecureFunction** Detects the use of insecure functions. | ✖️ |
 |**Magento2.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
 |**Magento2.SQL.RawQuery** Detects possible raw SQL queries. | ✖️ |
 |**Squiz.PHP.NonExecutableCode** Warns about code that can never been executed. | ✖️ |
@@ -60,6 +60,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
 |**Magento2.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
 |**Magento2.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
+|**Magento2.Functions.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
 |**Magento2.Functions.StaticFunction** Detects static function definitions. | ✖️ |
 |**Magento2.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
 |**Magento2.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
