@@ -75,7 +75,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.CodeAnalysis.JumbledIncrementer** Detects incrementer jumbling in for loops. | ✖️ |
 |**Generic.CodeAnalysis.UnconditionalIfStatement** Detects unconditional if- and elseif-statements. | ✖️ |
 |**Generic.CodeAnalysis.UselessOverridingMethod** Detects unnecessary overridden methods that simply call their parent. | ✖️ |
-|**Generic.Metrics.CyclomaticComplexity** Checks the cyclomatic complexity (McCabe) for functions. | ✖️ |
 |**Generic.Metrics.NestingLevel** Checks the nesting level for methods. | ✖️ |
 |**Generic.PHP.DisallowShortOpenTag** Makes sure that shorthand PHP open tags are not used. | ✔️ ✖️ |
 |**Magento2.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
