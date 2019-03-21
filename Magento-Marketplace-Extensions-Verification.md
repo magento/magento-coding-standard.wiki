@@ -46,7 +46,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | Sniff Description | Fixable |
 | --- | --- |
 |**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
-|**Magento2.PHP.DateTime** Detects overcomplicated Date/Time handling. | ✖️ |
 |**Magento2.Security.InsecureFunction** Detects the use of insecure functions. | ✖️ |
 |**Magento2.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
 |**Magento2.SQL.RawQuery** Detects possible raw SQL queries. | ✖️ |
@@ -56,7 +55,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | Sniff Description | Fixable |
 | --- | --- |
 |**Magento2.Classes.AbstractApi** Abstract classes MUST NOT be marked as public `@api`. | ✖️ |
-|**Magento2.Classes.ObjectInstantiation** Detects direct object instantiation via `new` keyword. | ✖️ |
 |**Magento2.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
 |**Magento2.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
 |**Magento2.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
@@ -81,7 +79,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.Metrics.NestingLevel** Checks the nesting level for methods. | ✖️ |
 |**Generic.PHP.DisallowShortOpenTag** Makes sure that shorthand PHP open tags are not used. | ✔️ ✖️ |
 |**Magento2.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
-|**Magento2.Exceptions.Namespace** Detects possible usage of exceptions without namespace declaration. | ✖️ |
 |**Magento2.PHP.LiteralNamespaces** Detects the use of literal class and interface names. | ✖️ |
 |**Magento2.PHP.Var** Detects possible usage of `var` language construction. | ✖️ |
 |**Magento2.Performance.EmptyCheck** Allows easily detect wrong approach for checking empty variables in conditions. | ✖️ |
