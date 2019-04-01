@@ -80,7 +80,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
 |**Magento2.PHP.LiteralNamespaces** Detects the use of literal class and interface names. | ✖️ |
 |**Magento2.PHP.Var** Detects possible usage of `var` language construction. | ✖️ |
-|**Magento2.Performance.EmptyCheck** Allows easily detect wrong approach for checking empty variables in conditions. | ✖️ |
 |**Magento2.Strings.StringConcat** Detects string concatenation via `+` operator. | ✖️ |
 |**PEAR.Functions.ValidDefaultValue** Ensures function params with default values are at the end of the declaration. | ✖️ |
 |**Squiz.Functions.GlobalFunction** Tests for functions outside of classes. | ✖️ |
