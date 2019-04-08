@@ -29,6 +29,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.PHP.DeprecatedFunctions** Discourages the use of deprecated PHP functions. | ✖️ |
 |**Generic.PHP.NoSilencedErrors** Throws an error or warning when any code prefixed with an asperand is encountered. | ✖️ |
 |**Generic.PHP.Syntax** Ensures PHP believes the syntax is clean. | ✖️ |
+|**Magento2.Classes.DiscouragedDependencies** Detects explicit request of proxies and interceptors in constructors. | ✖️ |
 |**Magento2.Legacy.MageEntity** Detects typical Magento 1.x (`Mage::`) classes constructions. | ✖️ |
 |**Magento2.NamingConvention.ReservedWords** Validates that class name is not reserved word. | ✖️ |
 |**Magento2.PHP.FinalImplementation** Magento is a highly extensible and customizable platform. The use of `final` classes and methods is prohibited. | ✖️ |
