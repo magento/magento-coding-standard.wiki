@@ -79,6 +79,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Generic.Metrics.NestingLevel** Checks the nesting level for methods. | ✖️ |
 |**Generic.PHP.DisallowShortOpenTag** Makes sure that shorthand PHP open tags are not used. | ✔️ ✖️ |
 |**Magento2.CodeAnalysis.EmptyBlock** Detects empty statements and functions. | ✖️ |
+|**[Magento2.Performance.ForeachArrayMerge](https://github.com/magento/magento-coding-standard/blob/develop/Magento2/Sniffs/Performance/ForeachArrayMergeSniff.md)** Detects `array_merge(...)` is used in a loop and is a resources greedy construction. | ✖️ |
 |**Magento2.PHP.LiteralNamespaces** Detects the use of literal class and interface names. | ✖️ |
 |**Magento2.PHP.Var** Detects possible usage of `var` language construction. | ✖️ |
 |**Magento2.Strings.StringConcat** Detects string concatenation via `+` operator. | ✖️ |
