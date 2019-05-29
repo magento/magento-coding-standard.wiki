@@ -36,6 +36,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.PHP.Goto** Detects use of `goto`. | ✖️ |
 |**Magento2.PHP.ReturnValueCheck** Detects misusing of `===` and `!===`operators when checking `srtpos`, `stripos`, `array_search` | ✖️ |
 |**Magento2.Security.IncludeFile** Detects possible improper usage of include functions. | ✖️ |
+|**Magento2.Security.InsecureFunction** Detects the use of insecure functions. | ✖️ |
 |**Magento2.Security.LanguageConstruct** Detects possible usage of discouraged language constructs (`exit`, `echo`, backquotes). | ✖️ |
 |**Magento2.Security.Superglobal** Detects possible usage of super global variables. | ✖️ |
 |**Magento2.Strings.ExecutableRegEx** Detects executable regular expressions. | ✖️ |
@@ -47,7 +48,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | Sniff Description | Fixable |
 | --- | --- |
 |**Generic.Files.ByteOrderMark** A simple sniff for detecting BOMs that may corrupt application work. | ✖️ |
-|**Magento2.Security.InsecureFunction** Detects the use of insecure functions. | ✖️ |
 |**Magento2.Security.XssTemplate** Detects not escaped output in `phtml` templates. | ✖️ |
 |**Magento2.SQL.RawQuery** Detects possible raw SQL queries. | ✖️ |
 |**Squiz.PHP.NonExecutableCode** Warns about code that can never been executed. | ✖️ |
