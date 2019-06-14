@@ -1,4 +1,3 @@
-# Magento Coding Standard Versioning
 This is the duplicate of [approved document](https://github.com/magento/architecture/blob/master/design-documents/testing/static/coding-standard-versioning.md) from [magento/architecture](https://github.com/magento/architecture) repository.
 Please refer to the related discussion [magento/architecture#136](https://github.com/magento/architecture/pull/136).
 
