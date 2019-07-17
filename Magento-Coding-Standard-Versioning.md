@@ -27,7 +27,7 @@ Since we want all users (core developers, community contributors, system integra
 ```
 ## Release cadence
 1.	Critical fixes (error during execution) deployed as ready in isolation.
-2.	Monthly releases that include:
+2.	Monthly releases (first Tuesday of every month) that include:
     - Bug fix to existing rule that prevents false-positive findings.
     - Implementing unit tests for existing rules.
     - Removing PHP CodeSniffer OOB rule from Magento Coding Standard `ruleset.xml` file.
