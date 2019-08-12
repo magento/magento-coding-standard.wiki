@@ -133,6 +133,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 ### Severity 5 warnings - Annotations and commenting
 | Sniff Description | Fixable |
 | --- | --- |
+|**Magento2.Commenting.ClassAndInterfacePHPDocFormatting** Detects PHPDoc formatting for classes and interfaces. | ✖️ |
 |**Magento2.Commenting.ConstantsPHPDocFormatting** Detects PHPDoc formatting for constants. | ✖️ |
 |**Squiz.Commenting.DocCommentAlignment** Tests that the stars in a doc comment align correctly. | ✔ |
 |**Squiz.PHP.CommentedOutCode** Warn about commented out code. | ✖️ |
