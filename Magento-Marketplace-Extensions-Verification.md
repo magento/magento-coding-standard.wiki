@@ -61,7 +61,6 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
 |**Magento2.Functions.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
 |**Magento2.Functions.StaticFunction** Detects static function definitions. | ✖️ |
-|**Magento2.Files.LineLength** Line length sniff which ignores long lines in case they contain strings intended for translation. | ✖️ |
 |**Magento2.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
 |**Magento2.PHP.ShortEchoSyntax** Validate short echo syntax is used. | ✖️ |
 |**Magento2.Templates.ThisInTemplate** Detects possible usage of `$this` variable files. | ✖️ |
@@ -94,6 +93,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 | --- | --- |
 |**Generic.ControlStructures.InlineControlStructure** Verifies that inline control statements are not present. | ✔ |
 |**Generic.Files.LineEndings** Checks that end of line characters are correct. | ✔ |
+|**Generic.Files.LineLength** Checks that line length does not exceed 120 characters limit. | ✖️ |
 |**Generic.Formatting.DisallowMultipleStatements** Ensures each statement is on a line by itself. | ✔ |
 |**Generic.Functions.FunctionCallArgumentSpacing** Checks that calls to methods and functions are spaced correctly. | ✔ |
 |**Generic.NamingConventions.UpperCaseConstantName** Ensures that constant names are all uppercase. | ✖️ |
