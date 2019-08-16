@@ -64,7 +64,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.Functions.StaticFunction** Detects static function definitions. | ✖️ |
 |**Magento2.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
 |**Magento2.PHP.ShortEchoSyntax** Validate short echo syntax is used. | ✖️ |
-|**Magento2.Templates.ThisInTemplate** Detects possible usage of `$this` variable files. | ✖️ |
+|**[Magento2.Templates.ThisInTemplate](https://github.com/magento/magento-coding-standard/blob/develop/Magento2/Sniffs/Templates/ThisInTemplateSniff.md)** Detects possible usage of `$this` variable files. | ✖️ |
 |**Magento2.Translation.ConstantUsage** Make sure that constants are not used as the first argument of translation function. | ✖️ |
 ### Severity 7 warnings - General code issues
 | Sniff Description | Fixable |
