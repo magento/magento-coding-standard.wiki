@@ -59,6 +59,7 @@ Fixable column identifies whether issue can be fixed by `phpcbf` tool
 |**Magento2.Classes.ObjectManager** Class ObjectManagerSniff detects direct `ObjectManager` usage. | ✖️ |
 |**Magento2.Exceptions.DirectThrow** Detects possible direct throws of `Exception`. | ✖️ |
 |**Magento2.Exceptions.ThrowCatch** Exceptions must not be handled in the same function where they are thrown. | ✖️ |
+|**Magento2.Exceptions.TryProcessSystemResources** Detects missing try-catch block when processing system resources. | ✖️ |
 |**Magento2.Functions.DiscouragedFunction** Detects possible usage of discouraged functions. | ✖️ |
 |**Magento2.Functions.StaticFunction** Detects static function definitions. | ✖️ |
 |**Magento2.NamingConvention.InterfaceName** Detects possible interface declaration without 'Interface' suffix. | ✖️ |
