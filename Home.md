@@ -7,7 +7,7 @@ Each sniff can have its own `severity` (priority) and `type` (error or war
 
 ### Consolidation
 There are few Magento related Coding Standards:
-- [Magento 2 Core sniffs](https://github.com/magento/magento2/tree/2.3-develop/dev/tests/static/framework/Magento/Sniffs)
+- [Magento 2 Core sniffs](https://github.com/magento/magento2/tree/2.3/dev/tests/static/framework/Magento/Sniffs)
 - [Magento Marketplace Extension Quality Program](https://github.com/magento/marketplace-eqp) (in short: MEQP)
 - [ExtDN PHP CodeSniffer rules](https://github.com/extdn/extdn-phpcs) (in short: Extdn)
 
