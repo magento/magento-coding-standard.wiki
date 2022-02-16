@@ -7,9 +7,7 @@
 1. Create a [new release on Github](https://github.com/magento/magento-coding-standard/releases)
 1. Ensure the new version is available in [packagist](https://packagist.org/packages/magento/magento-coding-standard)
 1. Notify the #coding-standard channel (from the Magento Open Source workspace)
-
-:loudspeaker: Hi folks, version {release-tag} of magento-coding-standard was released!
-
+> :loudspeaker: Hi folks, version {release-tag} of magento-coding-standard was released!
 1. Update `composer.json` from `magento-api-index`, `mray` and `uct` pointing to the new magento-coding-standard version
 1. Open a PR (for each repo) and merge it to develop
 1. Update composer.lock for `magento-commerce/magento2ce` and `magento-commerce/magento2ee`
