@@ -1,10 +1,14 @@
 ### Steps to release the Magento Coding Standards
 
-1. Increment the version in composer.json
-1. Update the composer.lock
+1. Increment the version in `composer.json` :+1:
+1. Run `composer update magento/magento-coding-standard` to update the `composer.lock`
+1. Open a PR and merge it to develop branch 
 1. Merge develop to master branch
 1. Create a GitHub release
+1. Notify the #coding-standard channel (from the Magento Open Source workspace) :loudspeaker:
 1. Ensure the new version is available in packagist
-1. Update composer.lock for magento2 ce and ee
-1. Check the magento-coding-standard against magento
-1. Notify marketplace
+1. Update `composer.json` from `magento-api-index`, `mray` and `uct` pointing to the new magento-coding-standard version :+1:
+1. Open a PR (for each repo) and merge it to develop
+1. Update composer.lock for `magento-commerce/magento2ce` and `magento-commerce/magento2ee` :+1:
+1. Open a PR (for both repos) and run tests `@magento run all tests`
+1. Make sure that all tests pass correctly :white_check_mark:
