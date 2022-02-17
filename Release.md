@@ -15,8 +15,8 @@
 
 ### Check `magento-coding-standard` against magento2ce and magento2ee prior to release
 The following instructions work for both `magento2ce` and `magento2ee`
-1. Get the latest changes from develop branch `git pull origin 2.4-develop` (git@github.com:magento-commerce/magento2*e.git)
-1. Assuming that you have already merged your changes to develop, *update `composer.json` file as follows*:
+1. Get the latest changes from develop branch `git pull origin 2.4-develop` (`git@github.com:magento-commerce/magento2*e.git`)
+1. Assuming that you have already merged your changes to develop, **update `composer.json` file as follows**:
 ```
 {
     "repositories": [
