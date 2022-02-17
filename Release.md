@@ -1,4 +1,4 @@
-# Steps to release the Magento Coding Standards
+# Steps to release the **Magento Coding Standard**
 
 In order to avoid broken builds in the Magento ecosystem and major issues, we would like to check the `magento-coding-standard` against `magento2ce` and `magento2ee` prior to the release.
 
