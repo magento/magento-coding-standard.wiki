@@ -42,8 +42,8 @@ Now, you need to follow these steps:
 1. Create a new branch from `develop` (i.e., `release-vN`)
 1. Increment the version in `composer.json`
 1. Run `composer update` to update the `composer.lock`
-1. Open a PR and merge it to `develop` branch
-1. Merge `develop` to `master` branch creating a new PR
+1. Open a PR on `magento-commerce/magento-coding-standard` and merge it to `develop` branch
+1. Merge `develop` branch to `master` branch creating a new PR on `magento-commerce/magento-coding-standard`
 1. Create a [new release on Github](https://github.com/magento/magento-coding-standard/releases)
 1. Ensure the new version is available in [packagist](https://packagist.org/packages/magento/magento-coding-standard)
 1. :loudspeaker: Notify the [#coding-standard channel](https://app.slack.com/client/T4YUW69CM/CFC88F1C6) (from the Magento Open Source workspace)
